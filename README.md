@@ -6,6 +6,8 @@ checks that `sources\boot.wim` and an install image are present, finds
 `oscdimg.exe` in the Windows ADK or installs it with winget if there is no local copy,
 and calls it with the UEFI and BIOS boot configuration a Windows install media needs.
 
+This script is BYOA -- Bring Your Own Autounattend.xml -- use an online tool such as [Schneegans.de Generate autounattend.xml files for Windows 10/11](https://schneegans.de/windows/unattend-generator/) or [Windows Assessment and Deployment Toolkit](https://learn.microsoft.com/en-us/windows-hardware/get-started/adk-install)
+
 | File | What it is |
 |---|---|
 | `Build-UnattendedWindows11ISO.ps1` | The signed script. Last code change 2026-11-09 |
